@@ -1,0 +1,1768 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B241C">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Presbiterianismo Puro e Simples — Aula 01: O Deus que faz aliança. Leitura guiada e responsiva sobre o pacto como o núcleo da teologia presbiteriana.">
+<title>Presbiterianismo Puro e Simples · Aula 01 — O Deus que faz aliança</title>
+<link rel="icon" type="image/png" href="assets/ic-estipulacoes.png">
+<style>
+/* ============================================================
+   Fontes locais (a página funciona totalmente offline)
+   ============================================================ */
+@font-face{font-family:'Fraunces';src:url('assets/fraunces-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Fraunces';src:url('assets/fraunces-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Fraunces';src:url('assets/fraunces-600-italic.woff2') format('woff2');font-weight:600;font-style:italic;font-display:swap}
+@font-face{font-family:'Inter';src:url('assets/inter-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('assets/inter-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('assets/inter-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url('assets/inter-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+
+/* ============================================================
+   Base e tokens
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --ink:#12231D;
+  --ink-soft:#384942;
+  --muted:#5E6D66;
+  --green-950:#061711;
+  --green-900:#0B241C;
+  --green-850:#0E2B22;
+  --green-800:#123528;
+  --green-700:#1B4A3A;
+  --green-600:#28624D;
+  --cream:#F7F2E8;
+  --paper:#FFFDF8;
+  --sand:#EFE6D5;
+  --sand-deep:#E8DCC7;
+  --gold:#E8B04A;
+  --gold-soft:#F3CD82;
+  --gold-deep:#946014;
+  --lime:#CFD86C;
+  --line:rgba(14,43,34,.13);
+  --line-strong:rgba(14,43,34,.22);
+  --line-light:rgba(247,242,232,.16);
+  --shadow:0 18px 45px -22px rgba(11,36,28,.35);
+  --radius:24px;
+  --font-display:'Fraunces',Georgia,'Times New Roman',serif;
+  --font-body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:74px;background:var(--green-950)}
+body{
+  margin:0;
+  font-family:var(--font-body);
+  font-size:16px;
+  line-height:1.6;
+  color:var(--ink);
+  background:var(--cream);
+  overflow-x:clip;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3,p,figure,blockquote,dl,dd{margin:0}
+ol,ul{margin:0;padding:0}
+::selection{background:var(--gold);color:var(--green-950)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+html.drawer-open,html.drawer-open body,html.lightbox-open,html.lightbox-open body{overflow:hidden}
+
+.skip-link{
+  position:fixed;left:12px;top:-80px;z-index:2000;
+  padding:11px 16px;border-radius:12px;
+  background:var(--gold-soft);color:var(--green-950);
+  font-size:.88rem;font-weight:700;text-decoration:none;
+  transition:top .2s ease;
+}
+.skip-link:focus{top:12px}
+
+/* Barra de progresso global */
+.progress-track{position:fixed;inset:0 0 auto 0;height:3px;z-index:1400;background:rgba(255,255,255,.07);pointer-events:none}
+.progress-bar{display:block;width:0;height:100%;border-radius:0 3px 3px 0;background:linear-gradient(90deg,var(--lime),var(--gold));transition:width .08s linear}
+
+/* ============================================================
+   Barra superior (mobile / tablet)
+   ============================================================ */
+.topbar{
+  position:fixed;top:3px;left:0;right:0;z-index:900;
+  height:58px;padding:0 14px 0 16px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  background:rgba(7,25,19,.86);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(247,242,232,.08);
+  color:var(--cream);
+  transition:background .25s ease,box-shadow .25s ease;
+}
+.topbar.is-scrolled{background:rgba(6,21,16,.95);box-shadow:0 10px 30px -18px rgba(0,0,0,.6)}
+.topbar__brand{display:flex;align-items:center;gap:10px;min-width:0;text-decoration:none}
+.brand-mark{
+  display:grid;place-items:center;flex-shrink:0;
+  width:34px;height:34px;border-radius:50%;
+  border:1px solid rgba(243,205,130,.6);
+  background:radial-gradient(circle at 35% 25%,rgba(232,176,74,.22),rgba(0,0,0,.1));
+  color:var(--gold-soft);font-family:var(--font-display);font-weight:600;font-size:1.08rem;line-height:1;
+}
+.topbar__titles{display:flex;flex-direction:column;min-width:0;line-height:1.15}
+.topbar__titles span{font-size:.59rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--lime)}
+.topbar__titles strong{font-size:.82rem;font-weight:600;letter-spacing:-.005em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.menu-btn{
+  display:inline-flex;align-items:center;gap:7px;flex-shrink:0;
+  min-height:40px;padding:8px 13px 8px 11px;
+  border-radius:999px;border:1px solid rgba(243,205,130,.36);
+  background:rgba(255,255,255,.045);
+  color:var(--cream);font-size:.76rem;font-weight:600;letter-spacing:.03em;
+  cursor:pointer;transition:background .2s ease,border-color .2s ease;
+}
+.menu-btn:hover{background:rgba(243,205,130,.14);border-color:rgba(243,205,130,.6)}
+.menu-btn svg{width:16px;height:16px;color:var(--gold-soft)}
+
+/* ============================================================
+   Trilho lateral (desktop)
+   ============================================================ */
+.rail{display:none}
+.rail__brand{display:flex;gap:12px;align-items:flex-start;text-decoration:none;color:var(--cream)}
+.rail__brand .brand-mark{width:42px;height:42px;font-size:1.3rem}
+.rail__brand strong{display:block;font-family:var(--font-display);font-weight:600;font-size:1.18rem;line-height:1.12;letter-spacing:-.01em;color:var(--cream)}
+.rail__brand small{display:block;margin-top:7px;font-size:.68rem;line-height:1.45;color:#A9BAB0;font-weight:500}
+.rail__label{margin:34px 0 10px;font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft)}
+.rail__nav ol{list-style:none;display:grid;gap:2px}
+.nav-link{
+  display:flex;align-items:baseline;gap:10px;
+  padding:9px 10px;border-radius:11px;
+  text-decoration:none;color:#B5C4BB;
+  font-size:.84rem;font-weight:500;line-height:1.35;
+  transition:background .2s ease,color .2s ease;
+  border-left:2px solid transparent;
+}
+.nav-link .nav-num{font-size:.63rem;font-weight:700;letter-spacing:.06em;color:rgba(243,205,130,.55);min-width:18px;font-variant-numeric:tabular-nums}
+.nav-link:hover{background:rgba(255,255,255,.055);color:var(--cream)}
+.nav-link[aria-current="location"]{background:rgba(243,205,130,.11);color:var(--cream);border-left-color:var(--gold);font-weight:600}
+.nav-link[aria-current="location"] .nav-num{color:var(--gold-soft)}
+.rail__progress{margin-top:auto;padding-top:26px}
+.rail__prog-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:.68rem;font-weight:600;letter-spacing:.04em;color:#A9BAB0}
+.rail__prog-head span:last-child{color:var(--gold-soft);font-variant-numeric:tabular-nums}
+.rail__bar{height:4px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden}
+.rail__bar span{display:block;width:0;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--lime),var(--gold));transition:width .1s linear}
+.rail__note{margin-top:16px;font-size:.68rem;line-height:1.55;color:#81968B}
+
+/* ============================================================
+   Índice em gaveta (mobile / tablet / botão do hero)
+   ============================================================ */
+.drawer{
+  position:fixed;inset:0;z-index:1100;
+  visibility:hidden;pointer-events:none;
+  transition:visibility 0s linear .34s;
+}
+.drawer.is-open{visibility:visible;pointer-events:auto;transition-delay:0s}
+.drawer__backdrop{
+  position:absolute;inset:0;background:rgba(3,12,9,.7);
+  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+  opacity:0;transition:opacity .3s ease;
+}
+.drawer.is-open .drawer__backdrop{opacity:1}
+.drawer__panel{
+  position:absolute;top:0;right:0;bottom:0;
+  width:min(92vw,420px);
+  display:flex;flex-direction:column;
+  padding:22px 18px 28px;
+  color:var(--cream);
+  background:
+    radial-gradient(90% 55% at 100% 0%,rgba(40,98,77,.55),transparent 60%),
+    linear-gradient(170deg,#0B241C 0%,#0E2B22 58%,#0A1F18 100%);
+  border-left:1px solid rgba(243,205,130,.2);
+  box-shadow:-24px 0 70px rgba(0,0,0,.4);
+  overflow-y:auto;overscroll-behavior:contain;
+  transform:translateX(100%);
+  transition:transform .34s cubic-bezier(.22,.8,.24,1);
+}
+.drawer.is-open .drawer__panel{transform:translateX(0)}
+.drawer__head{position:relative;padding:4px 48px 18px 4px;border-bottom:1px solid rgba(247,242,232,.12)}
+.drawer__head .eyebrow{margin-bottom:8px}
+.drawer__head h2{font-family:var(--font-display);font-weight:600;font-size:1.65rem;line-height:1.12;letter-spacing:-.015em;color:var(--cream)}
+.drawer__close{
+  position:absolute;top:0;right:0;
+  width:42px;height:42px;border-radius:50%;
+  border:1px solid rgba(243,205,130,.4);background:rgba(255,255,255,.05);
+  color:var(--cream);font-size:1.35rem;line-height:1;cursor:pointer;
+  display:grid;place-items:center;transition:background .2s ease;
+}
+.drawer__close:hover{background:rgba(243,205,130,.18)}
+.drawer__list{list-style:none;margin:10px 0 0;display:flex;flex-direction:column}
+.drawer__list li{border-bottom:1px solid rgba(247,242,232,.09)}
+.drawer__list .nav-link{
+  display:grid;grid-template-columns:26px 1fr 18px;align-items:center;gap:8px;
+  padding:12px 6px;border-left:0;border-radius:0 10px 10px 0;
+  color:var(--cream);font-size:.95rem;font-weight:600;
+}
+.drawer__list .nav-link .nav-num{font-size:.66rem;color:var(--gold-soft)}
+.drawer__list .nav-text{display:flex;flex-direction:column;gap:1px;min-width:0}
+.drawer__list .nav-sub{font-size:.72rem;font-weight:400;line-height:1.35;color:#9FB2A7}
+.drawer__list .nav-arrow{justify-self:end;color:rgba(243,205,130,.55);font-size:1rem;transition:transform .2s ease}
+.drawer__list .nav-link:hover .nav-arrow{transform:translateX(3px);color:var(--gold-soft)}
+.drawer__list .nav-link[aria-current="location"]{background:rgba(243,205,130,.11);border-left:0;box-shadow:inset 3px 0 0 var(--gold)}
+.drawer__foot{margin-top:auto;padding:22px 4px 0;font-size:.72rem;line-height:1.55;color:#8FA398}
+
+/* ============================================================
+   Estrutura principal
+   ============================================================ */
+.main{padding-top:61px;min-height:100vh;background:var(--cream)}
+.main__inner{width:100%}
+.wrap{width:100%;max-width:820px;margin:0 auto;padding:0 20px}
+
+.eyebrow{
+  display:flex;align-items:center;gap:10px;margin:0 0 14px;
+  font-family:var(--font-body);font-size:.68rem;font-weight:700;line-height:1;
+  letter-spacing:.17em;text-transform:uppercase;color:var(--gold-deep);
+}
+.eyebrow span{
+  display:inline-grid;place-items:center;min-width:32px;height:24px;padding:0 8px;
+  border-radius:999px;border:1px solid currentColor;
+  font-weight:700;letter-spacing:.08em;font-variant-numeric:tabular-nums;
+}
+.sec--dark .eyebrow{color:var(--gold-soft)}
+
+/* ============================================================
+   Hero
+   ============================================================ */
+.hero{
+  position:relative;overflow:hidden;color:var(--cream);
+  padding-bottom:40px;
+  background:
+    radial-gradient(110% 80% at 88% 4%,rgba(40,98,77,.62) 0%,transparent 55%),
+    linear-gradient(180deg,#0B241C 0%,#0A2019 55%,#081B15 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:190px;pointer-events:none;
+  background:radial-gradient(circle at 1px 1px,rgba(243,205,130,.14) 1px,transparent 0);
+  background-size:20px 20px;
+  -webkit-mask-image:linear-gradient(transparent,#000);mask-image:linear-gradient(transparent,#000);
+  opacity:.7;
+}
+.hero__banner{position:relative;background:#102C23;border-bottom:1px solid rgba(207,216,108,.18)}
+.hero__banner img{width:100%;aspect-ratio:3.25/1;object-fit:cover;object-position:72% 28%}
+.hero__body{position:relative;z-index:1;max-width:820px;margin:0 auto;padding:30px 20px 0}
+.hero__kicker{
+  display:flex;align-items:center;gap:10px;margin:0;
+  font-size:.66rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--lime);
+  animation:heroUp .7s cubic-bezier(.2,.7,.2,1) both;
+}
+.hero__kicker::before{content:"";width:22px;height:1px;background:var(--gold);flex-shrink:0}
+.hero h1{
+  margin:16px 0 0;
+  font-family:var(--font-display);font-weight:600;
+  font-size:clamp(2.05rem,10.6vw,4.35rem);
+  line-height:.96;letter-spacing:-.025em;color:var(--cream);
+  animation:heroUp .75s .06s cubic-bezier(.2,.7,.2,1) both;
+}
+.hero h1 span{display:block}
+.hero h1 em{display:block;font-style:italic;font-weight:600;color:var(--gold-soft);padding-bottom:.06em}
+.hero__sub{
+  margin:18px 0 0;max-width:30ch;
+  font-family:var(--font-display);font-weight:500;font-size:clamp(1.08rem,4.6vw,1.32rem);line-height:1.42;color:#E9E2D4;
+  animation:heroUp .75s .12s cubic-bezier(.2,.7,.2,1) both;
+}
+.hero__theme{
+  margin-top:24px;padding:2px 0 2px 15px;border-left:2px solid var(--gold);
+  animation:heroUp .75s .18s cubic-bezier(.2,.7,.2,1) both;
+}
+.hero__theme-label{display:block;font-size:.62rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--gold-soft)}
+.hero__theme p{margin:5px 0 2px;font-family:var(--font-display);font-weight:600;font-size:clamp(1.35rem,5.6vw,1.65rem);line-height:1.18;letter-spacing:-.01em;color:var(--cream)}
+.hero__theme small{display:block;font-size:.84rem;line-height:1.5;color:#B4C4BB}
+.hero__actions{
+  display:flex;flex-direction:column;gap:10px;margin-top:26px;
+  animation:heroUp .75s .24s cubic-bezier(.2,.7,.2,1) both;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:52px;padding:12px 22px;border-radius:999px;
+  font-family:var(--font-body);font-size:.93rem;font-weight:700;letter-spacing:.005em;
+  text-decoration:none;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s ease,background .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.btn svg{width:17px;height:17px;flex-shrink:0}
+.btn--gold{
+  color:#12261F;
+  background:linear-gradient(180deg,#F2C672 0%,#E2A43D 100%);
+  box-shadow:0 14px 30px -14px rgba(232,176,74,.65),inset 0 1px 0 rgba(255,255,255,.38);
+}
+.btn--gold:hover{transform:translateY(-1px);box-shadow:0 18px 34px -14px rgba(232,176,74,.75),inset 0 1px 0 rgba(255,255,255,.38)}
+.btn--ghost{color:var(--cream);background:rgba(255,255,255,.04);border-color:rgba(243,205,130,.4)}
+.btn--ghost:hover{background:rgba(243,205,130,.12);border-color:rgba(243,205,130,.7)}
+.hero__meta{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  margin:28px 0 0;padding:17px 0 0;border-top:1px solid rgba(247,242,232,.13);
+  animation:heroUp .75s .3s cubic-bezier(.2,.7,.2,1) both;
+}
+.hero__meta div{padding:0 12px;border-left:1px solid rgba(247,242,232,.12)}
+.hero__meta div:first-child{padding-left:0;border-left:0}
+.hero__meta dt{font-size:.61rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#90A69A}
+.hero__meta dd{margin:4px 0 0;font-family:var(--font-display);font-weight:600;font-size:1.28rem;line-height:1.1;color:var(--gold-soft)}
+@keyframes heroUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* ============================================================
+   Seções e cabeçalhos
+   ============================================================ */
+.sec{position:relative;padding:62px 0 64px}
+.sec[tabindex="-1"]:focus{outline:none}
+.sec--cream{background:var(--cream)}
+.sec--sand{background:linear-gradient(180deg,#F2E9DA 0%,#EEE4D2 100%)}
+.sec--dark{
+  color:var(--cream);
+  background:
+    radial-gradient(110% 70% at 88% 0%,rgba(40,98,77,.5) 0%,transparent 56%),
+    linear-gradient(180deg,#0B241C 0%,#081C16 100%);
+}
+.sec--dark + .sec--dark{border-top:1px solid rgba(243,205,130,.1)}
+.sec-head{margin-bottom:28px}
+.sec-title{
+  margin:0;max-width:19ch;
+  font-family:var(--font-display);font-weight:600;
+  font-size:clamp(1.98rem,7.7vw,3.05rem);
+  line-height:1.07;letter-spacing:-.022em;color:var(--green-900);
+  text-wrap:balance;
+}
+.sec-title em{font-style:italic;color:var(--gold-deep)}
+.sec--dark .sec-title{color:var(--cream)}
+.sec--dark .sec-title em{color:var(--gold-soft)}
+.sec-lead{margin:15px 0 0;max-width:60ch;font-size:1rem;line-height:1.68;color:var(--ink-soft)}
+.sec--dark .sec-lead{color:#C3D0C7}
+
+/* ============================================================
+   Tese (seção 01)
+   ============================================================ */
+.thesis{
+  position:relative;overflow:hidden;
+  padding:22px 20px 26px;border-radius:28px;
+  color:var(--cream);
+  background:
+    radial-gradient(90% 100% at 100% 0%,rgba(207,216,108,.17) 0%,transparent 55%),
+    linear-gradient(155deg,#143C2F 0%,#0B241C 58%,#081B15 100%);
+  border:1px solid rgba(243,205,130,.17);
+  box-shadow:var(--shadow);
+}
+.thesis::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle at 1px 1px,rgba(243,205,130,.13) 1px,transparent 0);
+  background-size:18px 18px;
+  -webkit-mask-image:linear-gradient(120deg,transparent 38%,#000);mask-image:linear-gradient(120deg,transparent 38%,#000);
+}
+.thesis > *{position:relative}
+.thesis__top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:22px}
+.thesis__label{
+  display:inline-flex;align-items:center;gap:8px;padding-top:6px;
+  font-size:.63rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--gold-soft);
+}
+.thesis__label::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime);flex-shrink:0}
+.thesis__art{display:flex;flex-shrink:0;padding-right:4px}
+.thesis__art img{
+  width:76px;height:50px;object-fit:cover;border-radius:10px;
+  border:2px solid rgba(243,205,130,.55);
+  box-shadow:0 10px 24px -10px rgba(0,0,0,.6);
+}
+.thesis__art img:first-child{transform:rotate(-4deg) translateY(2px)}
+.thesis__art img:last-child{margin-left:-15px;transform:rotate(4deg)}
+.thesis__text{
+  font-family:var(--font-display);font-weight:500;
+  font-size:clamp(1.32rem,5.25vw,1.92rem);line-height:1.4;letter-spacing:-.008em;color:#F7F2E8;
+  text-wrap:pretty;
+}
+.thesis__text strong{font-weight:600;color:var(--lime)}
+.thesis__climax{
+  display:block;margin-top:15px;padding-top:15px;
+  border-top:1px solid rgba(243,205,130,.22);
+  color:var(--gold-soft);font-style:italic;font-weight:600;
+}
+.after-note{margin:20px 2px 0;font-size:.93rem;line-height:1.68;color:var(--muted)}
+
+/* ============================================================
+   Citações
+   ============================================================ */
+.quote-stack{display:grid;gap:16px}
+.quote{
+  position:relative;
+  padding:21px 20px 23px;border-radius:24px;
+  background:var(--paper);border:1px solid var(--line);
+  box-shadow:0 16px 40px -32px rgba(11,36,28,.4);
+}
+.quote__head{display:flex;align-items:center;gap:12px;margin-bottom:15px}
+.quote__avatar{
+  width:52px;height:52px;flex-shrink:0;object-fit:cover;
+  border-radius:16px;border:2px solid rgba(232,176,74,.62);
+  background:var(--sand);
+}
+.quote__name{margin:0;font-size:.91rem;font-weight:700;line-height:1.3;letter-spacing:-.008em;color:var(--green-900)}
+.quote__work{margin:2px 0 0;font-size:.79rem;line-height:1.42;color:var(--muted)}
+.quote__work span,.quote__work cite{font-style:normal}
+.quote__work span{color:var(--gold-deep);font-weight:600;white-space:nowrap}
+.quote__mark{
+  margin-left:auto;flex-shrink:0;align-self:flex-start;
+  font-family:var(--font-display);font-weight:600;font-size:3.3rem;line-height:.7;
+  color:var(--gold);opacity:.72;transform:translateY(8px);user-select:none;
+}
+.quote blockquote p{
+  margin:0;font-family:var(--font-display);font-weight:500;
+  font-size:clamp(1.13rem,4.35vw,1.36rem);line-height:1.53;letter-spacing:-.003em;color:#24352F;
+  text-wrap:pretty;
+}
+.quote blockquote strong{
+  font-weight:600;color:var(--green-900);
+  background:linear-gradient(transparent 64%,rgba(232,176,74,.34) 0);
+  padding:0 2px;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone;
+}
+.quote--feature{
+  color:var(--cream);
+  background:
+    radial-gradient(90% 100% at 100% 0%,rgba(207,216,108,.17) 0%,transparent 55%),
+    linear-gradient(155deg,#143C2F 0%,#0B241C 62%,#081B15 100%);
+  border-color:rgba(243,205,130,.2);
+  padding:23px 21px 26px;
+  box-shadow:var(--shadow);
+}
+.quote--feature .quote__name{color:var(--cream)}
+.quote--feature .quote__work{color:#B4C4BB}
+.quote--feature .quote__work span{color:var(--gold-soft)}
+.quote--feature .quote__mark{color:var(--gold-soft);opacity:.8}
+.quote--feature blockquote p{color:#F1EBDD;font-size:clamp(1.18rem,4.65vw,1.46rem);line-height:1.48}
+.quote--feature blockquote strong{color:var(--gold-soft);background:none;padding:0}
+.quote--closing blockquote p{font-size:clamp(1.1rem,4.2vw,1.32rem);line-height:1.57}
+.quote--closing .quote__avatar{width:58px;height:58px}
+
+.subhead{display:flex;align-items:center;gap:11px;margin:36px 0 17px}
+.subhead:first-of-type{margin-top:4px}
+.subhead__num{
+  display:grid;place-items:center;flex-shrink:0;width:30px;height:30px;border-radius:50%;
+  background:var(--green-900);color:var(--gold-soft);
+  font-size:.7rem;font-weight:700;line-height:1;letter-spacing:.03em;
+}
+.subhead h3{margin:0;font-family:var(--font-display);font-weight:600;font-size:clamp(1.3rem,4.8vw,1.56rem);line-height:1.2;letter-spacing:-.012em;color:var(--green-900)}
+.subhead::after{content:"";flex:1;height:1px;background:var(--line);margin-left:4px}
+.key-term{
+  display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;
+  margin:0 0 16px;padding:12px 15px;border-radius:16px;
+  background:rgba(232,176,74,.12);border:1px solid rgba(148,96,20,.22);
+  font-size:.86rem;line-height:1.5;color:var(--ink-soft);
+}
+.key-term span{font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep)}
+.key-term strong{font-family:var(--font-display);font-weight:600;font-style:italic;font-size:1.2rem;line-height:1;color:var(--green-900)}
+
+/* ============================================================
+   Elementos do pacto (seção 04)
+   ============================================================ */
+.el-grid{display:grid;gap:14px;margin-top:28px}
+.el-card{
+  position:relative;overflow:hidden;
+  display:flex;flex-direction:column;
+  padding:19px 20px 21px;border-radius:24px;
+  background:linear-gradient(160deg,rgba(255,255,255,.078) 0%,rgba(255,255,255,.028) 100%);
+  border:1px solid rgba(243,205,130,.18);
+}
+.el-card::after{
+  content:"";position:absolute;right:-52px;top:-52px;width:156px;height:156px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,176,74,.22) 0%,transparent 68%);
+  pointer-events:none;
+}
+.el-card__top{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.el-card__icon{
+  display:grid;place-items:center;width:66px;height:66px;flex-shrink:0;border-radius:20px;
+  background:radial-gradient(circle at 30% 25%,rgba(232,176,74,.22) 0%,rgba(0,0,0,.18) 100%);
+  border:1px solid rgba(243,205,130,.3);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12);
+}
+.el-card__icon img{width:42px;height:42px;object-fit:contain}
+.el-card__num{
+  padding:5px 11px;border-radius:999px;border:1px solid rgba(243,205,130,.34);
+  font-family:var(--font-body);font-weight:700;font-size:.76rem;line-height:1.45;letter-spacing:.09em;
+  color:var(--gold-soft);font-variant-numeric:tabular-nums;
+}
+.el-card h3{position:relative;z-index:1;font-family:var(--font-display);font-weight:600;font-size:1.5rem;line-height:1.15;letter-spacing:-.012em;color:var(--cream)}
+.el-card__sub{margin:6px 0 10px;font-size:.68rem;font-weight:700;line-height:1.45;letter-spacing:.13em;text-transform:uppercase;color:var(--lime)}
+.el-card > p:last-child{position:relative;z-index:1;font-size:.94rem;line-height:1.66;color:#C7D3CB}
+.el-card > p:last-child em{font-style:italic;color:#EDE5D6}
+
+/* Figura ampliável (infográficos originais) */
+.poster{margin:30px 0 0}
+.poster__btn{
+  position:relative;display:block;width:100%;padding:0;
+  border-radius:20px;overflow:hidden;cursor:zoom-in;
+  border:1px solid rgba(243,205,130,.26);background:#0B241C;
+  box-shadow:0 24px 54px -30px rgba(0,0,0,.85);
+  transition:transform .25s ease,border-color .25s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.poster__btn:hover{transform:translateY(-2px);border-color:rgba(243,205,130,.58)}
+.poster__btn img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s ease}
+.poster__btn:hover img{transform:scale(1.015)}
+.poster__zoom{
+  position:absolute;right:11px;bottom:11px;
+  display:inline-flex;align-items:center;gap:7px;
+  padding:8px 12px;border-radius:999px;
+  background:rgba(6,23,17,.88);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  border:1px solid rgba(243,205,130,.42);
+  color:var(--cream);font-size:.74rem;font-weight:600;line-height:1;letter-spacing:.01em;
+}
+.poster__zoom svg{width:14px;height:14px;color:var(--gold-soft);flex-shrink:0}
+.poster figcaption{margin-top:11px;font-size:.77rem;line-height:1.5;text-align:center;color:#9FB2A7}
+.sec--sand .poster figcaption,.sec--cream .poster figcaption{color:var(--muted)}
+
+/* ============================================================
+   Pacto nas Escrituras (seção 05)
+   ============================================================ */
+.era-path{
+  display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;
+  margin:0 0 20px;list-style:none;
+  font-size:.68rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--green-700);
+}
+.era-path li{display:inline-flex;align-items:center;gap:8px}
+.era-path li:not(:last-child)::after{content:"→";color:var(--gold-deep);font-weight:600;letter-spacing:0}
+.era-grid{display:grid;gap:18px}
+.era{
+  background:var(--paper);border:1px solid var(--line);border-radius:26px;overflow:hidden;
+  box-shadow:0 18px 44px -32px rgba(11,36,28,.42);
+}
+.era__head{
+  display:flex;align-items:flex-start;gap:13px;padding:19px 20px 18px;
+  color:var(--cream);
+  background:
+    radial-gradient(90% 140% at 100% 0%,rgba(207,216,108,.17) 0%,transparent 55%),
+    linear-gradient(135deg,#143C2F 0%,#0B241C 100%);
+}
+.era__badge{
+  display:grid;place-items:center;flex-shrink:0;min-width:40px;height:40px;border-radius:13px;
+  border:1px solid rgba(243,205,130,.42);background:rgba(255,255,255,.055);
+  font-family:var(--font-display);font-weight:600;font-size:1.12rem;line-height:1;color:var(--gold-soft);
+}
+.era__kicker{margin:1px 0 3px;font-size:.65rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;line-height:1.4;color:var(--lime)}
+.era__head h3{margin:0;font-family:var(--font-display);font-weight:600;font-size:1.42rem;line-height:1.16;letter-spacing:-.012em;color:var(--cream);text-wrap:balance}
+.era__body{padding:17px 20px 22px}
+.era__ref{
+  margin:0;padding:11px 14px;border-radius:14px;
+  background:rgba(232,176,74,.12);border:1px solid rgba(148,96,20,.18);
+  font-size:.87rem;line-height:1.58;color:var(--ink-soft);
+}
+.era__ref span{display:inline-block;margin-right:5px;font-size:.61rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-deep)}
+.era__ref em{font-style:normal;color:var(--muted)}
+.era__point{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.era__label{
+  display:flex;flex-wrap:wrap;align-items:center;gap:5px 8px;margin:0 0 6px;
+  font-size:.77rem;font-weight:700;line-height:1.45;letter-spacing:.075em;text-transform:uppercase;color:var(--green-800);
+}
+.era__label .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex-shrink:0}
+.era__label small{
+  display:inline-block;padding:3px 8px;border-radius:999px;
+  background:rgba(27,74,58,.09);color:var(--green-700);
+  font-size:.6rem;font-weight:700;letter-spacing:.08em;line-height:1.5;text-transform:uppercase;
+}
+.era__point p:not(.era__label){font-size:.94rem;line-height:1.7;color:var(--ink-soft);text-wrap:pretty}
+.era__point p strong{font-weight:600;color:var(--green-800)}
+
+/* ============================================================
+   A Ceia do Senhor (seção 06)
+   ============================================================ */
+.ceia-banner{
+  position:relative;overflow:hidden;
+  display:flex;align-items:center;gap:15px;
+  padding:18px;border-radius:26px;color:var(--cream);
+  background:
+    radial-gradient(85% 130% at 100% 0%,rgba(207,216,108,.18) 0%,transparent 55%),
+    linear-gradient(140deg,#143C2F 0%,#0B241C 64%,#071913 100%);
+  border:1px solid rgba(243,205,130,.17);
+  box-shadow:var(--shadow);
+}
+.ceia-banner__art{
+  display:grid;place-items:center;flex-shrink:0;width:88px;height:88px;border-radius:22px;
+  background:rgba(255,255,255,.055);border:1px solid rgba(243,205,130,.27);
+}
+.ceia-banner__art img{width:70px;height:auto;object-fit:contain}
+.ceia-banner__kicker{margin:0 0 6px;font-size:.61rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;line-height:1.5;color:var(--lime)}
+.ceia-banner h3{margin:0;font-family:var(--font-display);font-weight:600;font-size:clamp(1.26rem,4.9vw,1.68rem);line-height:1.17;letter-spacing:-.012em;color:var(--cream);text-wrap:balance}
+.ceia-banner p:last-child{margin:7px 0 0;font-size:.83rem;line-height:1.55;color:#C7D3CB}
+.ceia-list{display:grid;gap:15px;margin-top:20px}
+.ceia-card{
+  padding:19px 19px 21px;border-radius:24px;
+  background:var(--paper);border:1px solid var(--line);
+  box-shadow:0 16px 40px -32px rgba(11,36,28,.42);
+}
+.ceia-card__head{display:flex;align-items:center;gap:13px}
+.ceia-card__icon{
+  display:grid;place-items:center;flex-shrink:0;width:60px;height:60px;border-radius:19px;
+  background:radial-gradient(circle at 32% 25%,#1F5140 0%,#0B241C 72%);
+  border:1px solid rgba(243,205,130,.32);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 10px 22px -14px rgba(11,36,28,.6);
+}
+.ceia-card__icon img{width:38px;height:38px;object-fit:contain}
+.ceia-card__num{display:block;margin-bottom:3px;font-size:.6rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;line-height:1.4;color:var(--gold-deep)}
+.ceia-card h3{margin:0;font-family:var(--font-display);font-weight:600;font-size:1.43rem;line-height:1.15;letter-spacing:-.012em;color:var(--green-900)}
+.ceia-card__sub{margin:3px 0 0;font-size:.66rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;line-height:1.45;color:var(--green-700)}
+.ceia-card__body{margin-top:14px;padding-top:14px;border-top:1px dashed rgba(14,43,34,.18)}
+.ceia-card__body p{font-size:.94rem;line-height:1.72;color:var(--ink-soft);text-wrap:pretty}
+.ceia-card__body p + p{margin-top:10px}
+.ceia-card__body strong{font-weight:600;color:var(--green-800)}
+
+/* ============================================================
+   Desenvolvimento progressivo (seção 07)
+   ============================================================ */
+.sec--panorama .sec-lead{color:#BDCCC2}
+.steps{display:grid;gap:13px;margin-top:28px}
+.step{
+  display:flex;align-items:flex-start;gap:13px;
+  padding:16px 15px 17px;border-radius:22px;
+  background:linear-gradient(160deg,rgba(255,255,255,.075) 0%,rgba(255,255,255,.028) 100%);
+  border:1px solid rgba(243,205,130,.16);
+}
+.step__track{display:flex;flex-direction:column;align-items:center;gap:7px;flex-shrink:0}
+.step__icon{
+  display:grid;place-items:center;width:60px;height:60px;border-radius:18px;
+  background:radial-gradient(circle at 30% 25%,rgba(232,176,74,.21) 0%,rgba(0,0,0,.17) 100%);
+  border:1px solid rgba(243,205,130,.3);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.1);
+}
+.step__icon img{width:39px;height:39px;object-fit:contain}
+.step__num{font-family:var(--font-display);font-weight:600;font-size:.83rem;line-height:1;letter-spacing:.08em;color:var(--gold-soft)}
+.step__content{min-width:0;padding-top:1px}
+.step h3{margin:0 0 2px;font-family:var(--font-display);font-weight:600;font-size:1.3rem;line-height:1.17;letter-spacing:-.012em;color:var(--cream)}
+.step__who{margin:0 0 8px;font-size:.64rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;line-height:1.5;color:var(--lime)}
+.step__ref{
+  display:inline-block;margin:0 0 8px;padding:3px 9px;border-radius:999px;
+  border:1px solid rgba(243,205,130,.26);background:rgba(0,0,0,.15);
+  font-size:.69rem;font-weight:600;line-height:1.5;letter-spacing:.02em;color:var(--gold-soft);
+}
+.step__desc{margin:0;font-size:.88rem;line-height:1.64;color:#C7D3CB;text-wrap:pretty}
+.panorama__footnote{margin:16px 3px 0;font-size:.78rem;line-height:1.6;color:#93A79C;text-align:center}
+
+/* ============================================================
+   Conclusão (seção 08) e agradecimento
+   ============================================================ */
+.takeaways{
+  margin-top:24px;padding:21px 20px 22px;border-radius:24px;
+  background:var(--paper);border:1px solid var(--line);
+  box-shadow:0 16px 40px -34px rgba(11,36,28,.42);
+}
+.takeaways h3{display:flex;align-items:center;gap:9px;margin:0 0 15px;font-family:var(--font-display);font-weight:600;font-size:1.4rem;line-height:1.2;letter-spacing:-.012em;color:var(--green-900)}
+.takeaways h3::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);flex-shrink:0}
+.takeaways ol{list-style:none;display:grid;gap:12px;counter-reset:take}
+.takeaways li{
+  position:relative;padding-left:39px;counter-increment:take;
+  font-size:.94rem;line-height:1.67;color:var(--ink-soft);
+}
+.takeaways li::before{
+  content:counter(take,decimal-leading-zero);
+  position:absolute;left:0;top:1px;display:grid;place-items:center;width:28px;height:28px;border-radius:9px;
+  background:var(--green-900);color:var(--gold-soft);
+  font-size:.69rem;font-weight:700;line-height:1;letter-spacing:.04em;
+}
+.takeaways li strong{font-weight:600;color:var(--green-900)}
+.thanks{
+  position:relative;overflow:hidden;margin-top:26px;border-radius:28px;text-align:center;
+  color:var(--cream);background:linear-gradient(180deg,#0B241C 0%,#071913 100%);
+  border:1px solid rgba(243,205,130,.17);box-shadow:var(--shadow);
+}
+.thanks__banner{display:block;width:100%;aspect-ratio:3.25/1;object-fit:cover;object-position:72% 28%;border-bottom:1px solid rgba(207,216,108,.18)}
+.thanks__body{padding:25px 22px 29px}
+.thanks__kicker{display:block;margin-bottom:8px;font-size:.63rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--lime)}
+.thanks h3{margin:0 0 10px;font-family:var(--font-display);font-weight:600;font-size:clamp(2.35rem,10vw,3.45rem);line-height:1;letter-spacing:-.02em;color:var(--gold-soft)}
+.thanks p{font-size:.88rem;line-height:1.6;color:#C7D3CB}
+.thanks__link{
+  display:inline-flex;align-items:center;gap:8px;margin-top:19px;padding:11px 19px;border-radius:999px;
+  border:1px solid rgba(243,205,130,.42);background:rgba(255,255,255,.035);
+  color:var(--cream);font-size:.83rem;font-weight:600;text-decoration:none;
+  transition:background .2s ease,color .2s ease,border-color .2s ease;
+}
+.thanks__link:hover{background:var(--gold-soft);border-color:var(--gold-soft);color:var(--green-950)}
+.thanks__link svg{width:15px;height:15px}
+
+/* ============================================================
+   Rodapé e referências
+   ============================================================ */
+.footer{
+  padding:48px 0 34px;color:var(--cream);
+  background:
+    radial-gradient(90% 100% at 10% 0%,rgba(40,98,77,.34) 0%,transparent 55%),
+    var(--green-950);
+  border-top:1px solid rgba(243,205,130,.15);
+}
+.footer .wrap{max-width:830px}
+.footer__eyebrow{margin:0 0 8px;font-size:.62rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--gold-soft)}
+.footer h2{margin:0;font-family:var(--font-display);font-weight:600;font-size:clamp(1.75rem,6.5vw,2.25rem);line-height:1.1;letter-spacing:-.018em;color:var(--cream)}
+.refs{list-style:none;margin:18px 0 0}
+.refs li{padding:13px 0;border-top:1px solid rgba(247,242,232,.12)}
+.refs li:last-child{border-bottom:1px solid rgba(247,242,232,.12)}
+.refs strong{display:block;font-family:var(--font-display);font-weight:600;font-size:1.06rem;line-height:1.35;letter-spacing:-.005em;color:var(--cream)}
+.refs span{display:block;margin-top:2px;font-size:.82rem;line-height:1.58;color:#A9BAB0}
+.refs em{font-style:normal;color:var(--gold-soft)}
+.footer__note{margin:18px 0 0;font-size:.78rem;line-height:1.68;color:#8FA398}
+.footer__bottom{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;
+  margin-top:24px;padding-top:18px;border-top:1px solid rgba(247,242,232,.12);
+  font-size:.74rem;line-height:1.5;color:#8FA398;
+}
+.footer__bottom a{
+  display:inline-flex;align-items:center;gap:6px;
+  color:var(--gold-soft);font-weight:600;text-decoration:none;
+}
+.footer__bottom a:hover{text-decoration:underline;text-underline-offset:3px}
+.footer__bottom svg{width:14px;height:14px}
+
+/* ============================================================
+   Botão voltar ao topo
+   ============================================================ */
+.to-top{
+  position:fixed;right:15px;bottom:calc(17px + env(safe-area-inset-bottom));z-index:800;
+  display:grid;place-items:center;width:46px;height:46px;padding:0;border-radius:50%;
+  border:1px solid rgba(243,205,130,.45);background:rgba(11,36,28,.92);color:var(--gold-soft);
+  cursor:pointer;box-shadow:0 12px 32px rgba(0,0,0,.3);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  opacity:0;transform:translateY(10px);pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease,background .2s ease;
+}
+.to-top.is-visible{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{background:var(--green-700)}
+.to-top svg{width:19px;height:19px}
+
+/* ============================================================
+   Lightbox dos infográficos
+   ============================================================ */
+.lightbox{
+  position:fixed;inset:0;z-index:1500;
+  width:100vw;max-width:none;height:100vh;height:100dvh;max-height:none;
+  margin:0;padding:0;border:0;background:transparent;color:var(--cream);
+}
+.lightbox::backdrop{background:rgba(3,11,8,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.lightbox[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:64px 10px 16px}
+.lightbox__btn{
+  position:fixed;top:calc(12px + env(safe-area-inset-top));z-index:2;
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  height:46px;padding:0 15px;border-radius:999px;
+  border:1px solid rgba(243,205,130,.45);background:rgba(11,36,28,.94);
+  color:var(--cream);font-size:.8rem;font-weight:600;line-height:1;cursor:pointer;
+  box-shadow:0 8px 24px rgba(0,0,0,.32);transition:background .2s ease;
+}
+.lightbox__btn:hover{background:rgba(27,74,58,.96)}
+.lightbox__zoom{right:68px;min-width:96px}
+.lightbox__zoom::before{content:"＋";font-size:.95rem;line-height:1;color:var(--gold-soft)}
+.lightbox.is-zoomed .lightbox__zoom::before{content:"－"}
+.lightbox__close{right:14px;width:46px;padding:0;font-size:1.45rem;line-height:1}
+.lightbox__scroll{
+  width:auto;max-width:100%;max-height:calc(100vh - 126px);max-height:calc(100dvh - 126px);
+  overflow:auto;border-radius:14px;border:1px solid rgba(243,205,130,.25);background:#0B241C;
+  overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+}
+.lightbox__img{display:block;width:min(94vw,1344px);max-width:none;height:auto}
+.lightbox.is-zoomed .lightbox__img{width:min(190vw,1900px)}
+.lightbox__caption{margin:0;max-width:72ch;padding:0 12px;text-align:center;font-size:.8rem;line-height:1.5;color:#D6DFD9}
+
+/* ============================================================
+   Breakpoints
+   ============================================================ */
+@media (max-width:374px){
+  .hero__meta div{padding:0 7px}
+  .hero__meta dd{font-size:1.12rem;white-space:nowrap}
+  .thesis{padding:20px 17px 24px}
+  .thesis__top{gap:10px}
+  .thesis__art{padding-right:0}
+  .thesis__art img{width:66px;height:45px}
+  .thesis__art img:last-child{margin-left:-13px}
+  .thesis__label{padding-top:4px;font-size:.56rem;letter-spacing:.11em}
+}
+@media (min-width:480px){
+  .hero__actions{flex-direction:row;flex-wrap:wrap}
+  .hero__actions .btn{flex:0 1 auto;min-width:208px}
+  .thesis{padding:26px 26px 30px}
+  .thesis__art img{width:88px;height:58px}
+  .quote{padding:24px 24px 26px}
+  .ceia-banner{padding:23px;gap:19px}
+  .ceia-banner__art{width:104px;height:104px}
+  .ceia-banner__art img{width:82px}
+  .ceia-card{padding:22px 22px 24px}
+}
+@media (min-width:640px){
+  .wrap{padding:0 26px}
+  .sec{padding:82px 0 86px}
+  .sec-head{margin-bottom:34px}
+  .hero__body{padding:37px 26px 0}
+  .hero__sub{font-size:1.34rem}
+  .hero__theme p{font-size:1.58rem}
+  .el-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .el-card:last-child{grid-column:1 / -1}
+  .el-card{padding:22px 22px 24px}
+  .el-card__icon{width:72px;height:72px}
+  .el-card__icon img{width:46px;height:46px}
+  .era-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .step{padding:19px 18px 20px}
+  .quote__avatar{width:56px;height:56px}
+  .quote--closing .quote__avatar{width:62px;height:62px}
+  .takeaways{padding:24px 24px 25px}
+  .thanks__body{padding:30px 26px 34px}
+  .footer{padding:54px 0 36px}
+}
+@media (min-width:900px){
+  .wrap{max-width:860px}
+  .hero__body{max-width:860px}
+  .el-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .el-card{grid-column:span 2}
+  .el-card:nth-child(4){grid-column:2 / span 2}
+  .el-card:nth-child(5){grid-column:4 / span 2}
+}
+@media (min-width:1120px){
+  html{scroll-padding-top:0}
+  .topbar{display:none}
+  .main{padding-top:0;margin-left:296px}
+  .wrap{max-width:830px;padding:0 30px}
+  .rail{
+    position:fixed;left:0;top:0;bottom:0;z-index:950;
+    display:block;width:296px;overflow-y:auto;color:var(--cream);
+    padding:32px 24px 26px;
+    background:
+      radial-gradient(80% 45% at 0% 0%,rgba(40,98,77,.46) 0%,transparent 60%),
+      linear-gradient(180deg,#061711 0%,#0A2019 55%,#0B241C 100%);
+    border-right:1px solid rgba(247,242,232,.09);
+    scrollbar-width:thin;scrollbar-color:rgba(243,205,130,.3) transparent;
+  }
+  .rail__inner{display:flex;flex-direction:column;flex:1;min-height:100%}
+  .hero{padding-bottom:48px}
+  .hero__banner img{aspect-ratio:900/250}
+  .hero__body{max-width:830px;padding:42px 30px 0}
+  .hero__theme p{font-size:1.64rem}
+  .sec{padding:88px 0 92px}
+  .ceia-banner{padding:28px;gap:24px}
+  .ceia-banner__art{width:118px;height:118px}
+  .ceia-banner__art img{width:94px}
+  .thanks__banner{aspect-ratio:900/250}
+  .thanks__body{padding:34px 28px 38px}
+  .footer{padding:64px 0 38px}
+  .to-top{right:26px;bottom:26px;width:50px;height:50px}
+}
+
+/* ============================================================
+   Acessibilidade e impressão
+   ============================================================ */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+}
+@media print{
+  html{scroll-padding-top:0}
+  .topbar,.rail,.drawer,.to-top,.progress-track,.lightbox{display:none !important}
+  .main{margin:0 !important;padding:0 !important;background:#fff}
+  .wrap{max-width:none;padding:0}
+  .hero,.sec--dark,.footer,.thesis,.quote--feature,.el-card,.step,.thanks{background:#fff !important;color:#000 !important}
+  .hero h1,.hero h1 em,.hero__sub,.hero__kicker,.hero__theme p,.hero__theme-label,.hero__theme small,.hero__meta dt,.hero__meta dd,.sec-title,.sec-title em,.sec-lead,.eyebrow,.thesis__text,.thesis__climax,.quote--feature .quote__name,.quote--feature .quote__work,.quote--feature blockquote p,.quote--feature blockquote strong,.el-card h3,.el-card__sub,.el-card > p:last-child,.el-card__num,.step h3,.step__who,.step__ref,.step__desc,.step__num,.sec--panorama .sec-lead,.poster figcaption{color:#000 !important}
+  .sec{padding:22px 0;break-inside:avoid-page}
+  .el-grid,.era-grid,.steps{display:block}
+  .el-card,.era,.step,.quote,.ceia-card,.takeaways{box-shadow:none;break-inside:avoid;margin-bottom:12px}
+  .poster{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="progress-track" aria-hidden="true"><span class="progress-bar" id="progressBar"></span></div>
+
+<!-- Barra superior: mobile e tablet -->
+<header class="topbar" id="topbar">
+  <a class="topbar__brand" href="#inicio" aria-label="Presbiterianismo Puro e Simples — voltar ao início">
+    <span class="brand-mark" aria-hidden="true">P</span>
+    <span class="topbar__titles"><span>Aula 01</span><strong>O Deus que faz aliança</strong></span>
+  </a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Abrir índice da aula">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h11"/></svg>
+    <span>Índice</span>
+  </button>
+</header>
+
+<!-- Trilho lateral: desktop -->
+<aside class="rail" aria-label="Navegação da aula">
+  <div class="rail__inner">
+    <a class="rail__brand" href="#inicio" aria-label="Presbiterianismo Puro e Simples — voltar ao início">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span><strong>Presbiterianismo<br>Puro e Simples</strong><small>Aula 01 · O Deus que faz aliança</small></span>
+    </a>
+    <p class="rail__label">Nesta aula</p>
+    <nav class="rail__nav" aria-label="Seções da aula">
+      <ol>
+        <li><a class="nav-link" href="#tema" data-nav="tema"><span class="nav-num">01</span><span>O Deus que faz aliança</span></a></li>
+        <li><a class="nav-link" href="#diagnostico" data-nav="diagnostico"><span class="nav-num">02</span><span>Promessas quebradas</span></a></li>
+        <li><a class="nav-link" href="#alianca" data-nav="alianca"><span class="nav-num">03</span><span>O que é uma aliança?</span></a></li>
+        <li><a class="nav-link" href="#elementos" data-nav="elementos"><span class="nav-num">04</span><span>Os cinco elementos</span></a></li>
+        <li><a class="nav-link" href="#escrituras" data-nav="escrituras"><span class="nav-num">05</span><span>Pacto nas Escrituras</span></a></li>
+        <li><a class="nav-link" href="#ceia" data-nav="ceia"><span class="nav-num">06</span><span>A Ceia do Senhor</span></a></li>
+        <li><a class="nav-link" href="#panorama" data-nav="panorama"><span class="nav-num">07</span><span>Panorama da aliança</span></a></li>
+        <li><a class="nav-link" href="#conclusao" data-nav="conclusao"><span class="nav-num">08</span><span>Conclusão</span></a></li>
+      </ol>
+    </nav>
+    <div class="rail__progress" aria-hidden="true">
+      <div class="rail__prog-head"><span>Progresso de leitura</span><span id="railPct">0%</span></div>
+      <div class="rail__bar"><span id="railBar"></span></div>
+    </div>
+    <p class="rail__note">Leitura guiada · página estática, funciona offline.</p>
+  </div>
+</aside>
+
+<!-- Índice em gaveta -->
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Índice da aula" aria-hidden="true">
+  <div class="drawer__backdrop" data-close-drawer></div>
+  <nav class="drawer__panel" aria-label="Seções da aula">
+    <div class="drawer__head">
+      <p class="eyebrow"><span>Aula 01</span> Índice</p>
+      <h2>O Deus que faz aliança</h2>
+      <button class="drawer__close" id="drawerClose" type="button" aria-label="Fechar índice">&times;</button>
+    </div>
+    <ol class="drawer__list">
+      <li><a class="nav-link" href="#tema" data-nav="tema"><span class="nav-num">01</span><span class="nav-text">O Deus que faz aliança<span class="nav-sub">A tese da aula</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+      <li><a class="nav-link" href="#diagnostico" data-nav="diagnostico"><span class="nav-num">02</span><span class="nav-text">Promessas quebradas<span class="nav-sub">O diagnóstico do nosso tempo</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+      <li><a class="nav-link" href="#alianca" data-nav="alianca"><span class="nav-num">03</span><span class="nav-text">O que é uma aliança?<span class="nav-sub">Juramentos, obrigações e sangue</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+      <li><a class="nav-link" href="#elementos" data-nav="elementos"><span class="nav-num">04</span><span class="nav-text">Os cinco elementos<span class="nav-sub">A estrutura do pacto</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+      <li><a class="nav-link" href="#escrituras" data-nav="escrituras"><span class="nav-num">05</span><span class="nav-text">Pacto nas Escrituras<span class="nav-sub">De Gênesis aos profetas</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+      <li><a class="nav-link" href="#ceia" data-nav="ceia"><span class="nav-num">06</span><span class="nav-text">A Ceia do Senhor<span class="nav-sub">A nova aliança em Cristo</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+      <li><a class="nav-link" href="#panorama" data-nav="panorama"><span class="nav-num">07</span><span class="nav-text">Panorama da aliança<span class="nav-sub">Da criação à consumação</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+      <li><a class="nav-link" href="#conclusao" data-nav="conclusao"><span class="nav-num">08</span><span class="nav-text">Conclusão<span class="nav-sub">A arquitetura da fé</span></span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+    </ol>
+    <p class="drawer__foot">Presbiterianismo Puro e Simples · Aula 01<br>Página adaptada da apresentação original.</p>
+  </nav>
+</div>
+
+<main class="main" id="conteudo">
+<div class="main__inner">
+
+  <!-- ====================== HERO ====================== -->
+  <header class="hero" id="inicio">
+    <div class="hero__banner">
+      <img src="assets/capa-banner.webp" width="900" height="250" alt="Gravura de um homem do século XIX sobre uma faixa verde-escura, atravessada por um traço verde-limão." fetchpriority="high" decoding="async">
+    </div>
+    <div class="hero__body">
+      <p class="hero__kicker">Aula 01 · Teologia Reformada</p>
+      <h1><span>Presbiterianismo</span><em>Puro e Simples</em></h1>
+      <p class="hero__sub">Quais as marcas da igreja que pertencemos?</p>
+      <div class="hero__theme">
+        <span class="hero__theme-label">Tema da aula</span>
+        <p>O Deus que faz aliança</p>
+        <small>Pacto como o núcleo da teologia presbiteriana</small>
+      </div>
+      <div class="hero__actions">
+        <a class="btn btn--gold" href="#tema">Começar a leitura
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+        </a>
+        <button class="btn btn--ghost" id="heroIndexBtn" type="button" aria-controls="drawer" aria-expanded="false">Ver o índice</button>
+      </div>
+      <dl class="hero__meta">
+        <div><dt>Blocos</dt><dd>8</dd></div>
+        <div><dt>Slides</dt><dd>21</dd></div>
+        <div><dt>Leitura</dt><dd>~12 min</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <!-- ====================== 01 · O TEMA ====================== -->
+  <section class="sec sec--cream" id="tema" aria-labelledby="tema-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow"><span>01</span> O tema</p>
+        <h2 class="sec-title" id="tema-title">O Deus que <em>faz aliança</em></h2>
+        <p class="sec-lead">Pacto como o núcleo da teologia presbiteriana. É essa convicção que sustenta toda a arquitetura da fé reformada.</p>
+      </header>
+      <div class="thesis">
+        <div class="thesis__top">
+          <span class="thesis__label">A tese da aula</span>
+          <div class="thesis__art" aria-hidden="true">
+            <img src="assets/antigo.webp" width="600" height="350" alt="" loading="lazy" decoding="async">
+            <img src="assets/estatuas.webp" width="600" height="330" alt="" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <p class="thesis__text">O centro da Teologia Reformada em geral, e da Igreja Presbiteriana em específico, é a noção bíblica de <strong>pacto</strong>, ou ainda, de <strong>aliança</strong>.<span class="thesis__climax">Sem essa noção, toda arquitetura presbiteriana cai!</span></p>
+      </div>
+      <p class="after-note">Tudo o que vem a seguir — o diagnóstico do nosso tempo, as definições, os cinco elementos do pacto e o percurso pela Escritura — converge para essa mesma convicção.</p>
+    </div>
+  </section>
+
+  <!-- ====================== 02 · DIAGNÓSTICO ====================== -->
+  <section class="sec sec--sand" id="diagnostico" aria-labelledby="diagnostico-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow"><span>02</span> Diagnóstico</p>
+        <h2 class="sec-title" id="diagnostico-title">Um mundo de <em>promessas quebradas</em></h2>
+        <p class="sec-lead">Antes de olhar para a aliança de Deus, a aula nos coloca diante do nosso próprio tempo: a confiança tornou-se frágil, e vivemos cercados de promessas que não se cumprem.</p>
+      </header>
+      <div class="quote-stack">
+        <figure class="quote">
+          <div class="quote__head">
+            <img class="quote__avatar" src="assets/han.webp" width="420" height="420" alt="Retrato do filósofo Byung-Chul Han." loading="lazy" decoding="async">
+            <div>
+              <p class="quote__name">Byung-Chul Han</p>
+              <p class="quote__work"><cite>Sociedade da Transparência</cite> <span>· p. 19</span></p>
+            </div>
+            <span class="quote__mark" aria-hidden="true">“</span>
+          </div>
+          <blockquote><p>A intensa <strong>exigência por transparência</strong> aponta precisamente para o fato de que o <strong>fundamento moral da sociedade se tornou frágil</strong>… Assim, vivemos numa sociedade da desconfiança e da suspeita que, em virtude do desaparecimento da confiança, agarra-se ao <strong>controle</strong>.</p></blockquote>
+        </figure>
+        <figure class="quote">
+          <div class="quote__head">
+            <img class="quote__avatar" src="assets/horton.webp" width="420" height="420" alt="Retrato do teólogo Michael Horton." loading="lazy" decoding="async">
+            <div>
+              <p class="quote__name">Michael Horton</p>
+              <p class="quote__work"><cite>O Deus da Promessa</cite> <span>· p. 7</span></p>
+            </div>
+            <span class="quote__mark" aria-hidden="true">“</span>
+          </div>
+          <blockquote><p>Vivemos num mundo de promessas quebradas. Somos ligados uns aos outros por uma frágil rede de comunicação verdadeira e compromissos práticos; e quando qualquer parte dessa rede sofre forte pressão, a confiança da qual os nossos relacionamentos dependem pode se quebrar com facilidade… Contudo, antes, durante e depois das promessas quebradas da humanidade, <strong>o Deus que faz promessas e as guarda está presente e não deixa que a rede se desmanche</strong>.</p></blockquote>
+        </figure>
+        <figure class="quote">
+          <div class="quote__head">
+            <img class="quote__avatar" src="assets/robertson.webp" width="420" height="420" alt="Retrato do teólogo O. Palmer Robertson." loading="lazy" decoding="async">
+            <div>
+              <p class="quote__name">O. Palmer Robertson</p>
+              <p class="quote__work"><cite>Alianças</cite> <span>· p. 9</span></p>
+            </div>
+            <span class="quote__mark" aria-hidden="true">“</span>
+          </div>
+          <blockquote><p>Você procura algo para mantê-lo perto de Deus? Algo que lhe dê a certeza de que ele nunca deixa você sozinho? Então você está procurando pela aliança de Deus, sua promessa eterna!… <strong>A aliança de Deus fornece o fundamento e a estrutura para a vida.</strong> O casamento é mais bem entendido como uma aliança, um compromisso tripartido entre homem, mulher e o Senhor. Pais e filhos podem se relacionar melhor uns com os outros quando têm consciência da aliança de Deus com a família. As responsabilidades no trabalho têm significado apenas a partir do entendimento do compromisso que Deus fez, no início da criação com o mundo.</p></blockquote>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== 03 · A ALIANÇA ====================== -->
+  <section class="sec sec--cream" id="alianca" aria-labelledby="alianca-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow"><span>03</span> A aliança</p>
+        <h2 class="sec-title" id="alianca-title">O que é uma <em>aliança</em>?</h2>
+        <p class="sec-lead">Se Deus é um Deus de aliança e fomos criados à sua imagem, então a aliança não é um detalhe: é a estrutura que dá forma à vida inteira.</p>
+      </header>
+
+      <h3 class="subhead"><span class="subhead__num" aria-hidden="true">A</span> Criados como criaturas da aliança</h3>
+      <div class="quote-stack">
+        <figure class="quote">
+          <div class="quote__head">
+            <img class="quote__avatar" src="assets/horton.webp" width="420" height="420" alt="Retrato do teólogo Michael Horton." loading="lazy" decoding="async">
+            <div>
+              <p class="quote__name">Michael Horton</p>
+              <p class="quote__work"><cite>O Deus da Promessa</cite> <span>· p. 7</span></p>
+            </div>
+            <span class="quote__mark" aria-hidden="true">“</span>
+          </div>
+          <blockquote><p><strong>A própria existência de Deus é de aliança</strong>: o Pai, o Filho e o Espírito Santo vivem em mútua dedicação incessante, que se estende para além da Divindade para criar uma comunidade de criaturas que servem como uma analogia gigante do relacionamento da Divindade. Criados à imagem do Deus Triúno, <strong>somos por natureza sociáveis</strong>, estabelecedores de relacionamentos interdependentes, encontrando-nos no outro e não apenas em nós mesmos.</p></blockquote>
+        </figure>
+        <figure class="quote">
+          <div class="quote__head">
+            <img class="quote__avatar" src="assets/horton.webp" width="420" height="420" alt="" loading="lazy" decoding="async">
+            <div>
+              <p class="quote__name">Michael Horton</p>
+              <p class="quote__work"><cite>O Deus da Promessa</cite> <span>· p. 7-8</span></p>
+            </div>
+            <span class="quote__mark" aria-hidden="true">“</span>
+          </div>
+          <blockquote><p>Diferentes das pessoas da Trindade, houve tempo em que nós não existíamos. Mas quando Deus decidiu criar, o seu decreto não foi o de um monarca solitário, mas de um Pai, Filho e Espírito Santo cheios de gozo, estabelecendo uma analogia criada e finita do seu relacionamento eterno de dar e receber. Não fomos apenas criados e então recebemos uma aliança; <strong>fomos criados como criaturas da aliança</strong> — parceiros não na divindade, certamente, mas no drama prestes a se desenrolar na História. Como criaturas da aliança por natureza, cada pessoa tem um relacionamento com Deus… não pode haver dúvida: <strong>todas as pessoas têm um relacionamento com Deus, e esse relacionamento é pactual.</strong> Desde que isso é verdade, é razoável que queiramos saber mais a respeito da natureza desse relacionamento.</p></blockquote>
+        </figure>
+      </div>
+
+      <h3 class="subhead"><span class="subhead__num" aria-hidden="true">B</span> Juramentos, obrigações e sangue</h3>
+      <p class="key-term"><span>Palavra-chave</span> <strong>berit</strong> — a palavra hebraica mais usada para aliança, pacto.</p>
+      <div class="quote-stack">
+        <figure class="quote">
+          <div class="quote__head">
+            <img class="quote__avatar" src="assets/horton.webp" width="420" height="420" alt="" loading="lazy" decoding="async">
+            <div>
+              <p class="quote__name">Michael Horton</p>
+              <p class="quote__work"><cite>O Deus da Promessa</cite> <span>· p. 8</span></p>
+            </div>
+            <span class="quote__mark" aria-hidden="true">“</span>
+          </div>
+          <blockquote><p>Então, o que é, exatamente, uma aliança, um pacto? Antecipando a definição que daremos no próximo capítulo, podemos começar dizendo que a palavra hebraica mais usada para esse conceito (<em>berit</em>), uma aliança é um relacionamento de <strong>“juramentos e obrigações”</strong> que implica <strong>compromissos mútuos, se bem que não necessariamente iguais</strong>. Conforme veremos em breve, algumas alianças bíblicas são mandamentos e promessas impostos unilateralmente; outras são assumidas pelas duas partes. Algumas são condicionais e outras incondicionais. Em outras palavras, na Escritura encontramos, sob o conceito amplo de juramentos e obrigações, uma grande variedade de alianças.</p></blockquote>
+        </figure>
+        <figure class="quote quote--feature">
+          <div class="quote__head">
+            <img class="quote__avatar" src="assets/robertson.webp" width="420" height="420" alt="Retrato do teólogo O. Palmer Robertson." loading="lazy" decoding="async">
+            <div>
+              <p class="quote__name">O. Palmer Robertson</p>
+              <p class="quote__work"><cite>Alianças</cite> <span>· p. 13</span></p>
+            </div>
+            <span class="quote__mark" aria-hidden="true">“</span>
+          </div>
+          <blockquote><p>Um aspecto merece atenção especial. O Criador Todo-Poderoso de todas as coisas não deixa os termos de sua aliança aos caprichos e fantasias de nossa imaginação. O Senhor, em sua própria sabedoria, estabelece os limites da bênção e da responsabilidade em suas alianças… <strong>uma aliança pode ser definida como um compromisso de sangue administrado soberanamente.</strong> Nas alianças divinas, a vida e a morte estão em jogo. Deus se compromete com os seres humanos e estes com ele.</p></blockquote>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== 04 · OS CINCO ELEMENTOS ====================== -->
+  <section class="sec sec--dark sec--elementos" id="elementos" aria-labelledby="elementos-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow"><span>04</span> Os cinco elementos</p>
+        <h2 class="sec-title" id="elementos-title">Os elementos essenciais <em>do pacto</em></h2>
+        <p class="sec-lead">A estrutura dos tratados de aliança na Teologia Bíblica. São cinco marcas que voltam a aparecer em cada etapa da história da redenção.</p>
+      </header>
+
+      <div class="el-grid">
+        <article class="el-card">
+          <div class="el-card__top">
+            <span class="el-card__icon"><img src="assets/ic-preamble.png" width="113" height="110" alt="" loading="lazy" decoding="async"></span>
+            <span class="el-card__num" aria-hidden="true">01</span>
+          </div>
+          <h3>Preâmbulo</h3>
+          <p class="el-card__sub">Identidade do Suserano</p>
+          <p>Deus se apresenta, revelando seu nome e caráter soberano <em>(quem Ele é)</em>.</p>
+        </article>
+        <article class="el-card">
+          <div class="el-card__top">
+            <span class="el-card__icon"><img src="assets/ic-prologo.png" width="107" height="111" alt="" loading="lazy" decoding="async"></span>
+            <span class="el-card__num" aria-hidden="true">02</span>
+          </div>
+          <h3>Prólogo Histórico</h3>
+          <p class="el-card__sub">O Poder e a Graça Passada</p>
+          <p>Deus relembra o que já fez pelo seu povo, demonstrando seu poder redentor e estabelecendo a base da gratidão antes de exigir qualquer coisa.</p>
+        </article>
+        <article class="el-card">
+          <div class="el-card__top">
+            <span class="el-card__icon"><img src="assets/ic-estipulacoes.png" width="117" height="100" alt="" loading="lazy" decoding="async"></span>
+            <span class="el-card__num" aria-hidden="true">03</span>
+          </div>
+          <h3>Estipulações</h3>
+          <p class="el-card__sub">Exigências e Leis</p>
+          <p>Os termos de fidelidade e obediência que o povo deve cumprir em resposta à graça recebida.</p>
+        </article>
+        <article class="el-card">
+          <div class="el-card__top">
+            <span class="el-card__icon"><img src="assets/ic-sancoes.png" width="135" height="109" alt="" loading="lazy" decoding="async"></span>
+            <span class="el-card__num" aria-hidden="true">04</span>
+          </div>
+          <h3>Sanções</h3>
+          <p class="el-card__sub">Bênçãos e Maldições</p>
+          <p>O que Deus promete pelo cumprimento do pacto (bênçãos) e o que Ele adverte ou ameaça caso haja quebra da aliança (maldições/juízo).</p>
+        </article>
+        <article class="el-card">
+          <div class="el-card__top">
+            <span class="el-card__icon"><img src="assets/ic-testemunhas.png" width="108" height="110" alt="" loading="lazy" decoding="async"></span>
+            <span class="el-card__num" aria-hidden="true">05</span>
+          </div>
+          <h3>Testemunhas e Sinais</h3>
+          <p class="el-card__sub">Memorial e Continuidade</p>
+          <p>Elementos visíveis (como o arco-íris, a circuncisão, o sábado, tábuas da lei ou testemunhas cósmicas) que selam o acordo e garantem sua transmissão às gerações futuras.</p>
+        </article>
+      </div>
+
+      <figure class="poster">
+        <button class="poster__btn" type="button" data-poster="assets/poster-elementos.webp" data-caption="Infográfico original — Elementos essenciais do pacto: a estrutura dos tratados de aliança na Teologia Bíblica." aria-label="Ampliar o infográfico Elementos essenciais do pacto">
+          <img src="assets/poster-elementos.webp" width="1344" height="756" alt="Infográfico original da apresentação: os cinco elementos essenciais do pacto — Preâmbulo, Prólogo Histórico, Estipulações, Sanções, Testemunhas e Sinais — dispostos ao redor de um altar." loading="lazy" decoding="async">
+          <span class="poster__zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5"/></svg>Ampliar infográfico</span>
+        </button>
+        <figcaption>Infográfico original da apresentação · toque para ampliar</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ====================== 05 · PACTO NAS ESCRITURAS ====================== -->
+  <section class="sec sec--sand" id="escrituras" aria-labelledby="escrituras-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow"><span>05</span> Nas Escrituras</p>
+        <h2 class="sec-title" id="escrituras-title">O pacto através <em>das Escrituras</em></h2>
+        <p class="sec-lead">Do Éden à promessa dos profetas, a aliança atravessa a história bíblica. Em cada etapa, os mesmos elementos voltam a aparecer — ora como exigência, ora como promessa.</p>
+      </header>
+
+      <ol class="era-path" aria-label="Percurso bíblico da aula">
+        <li>Gênesis</li><li>Êxodo</li><li>Samuel</li><li>Profetas</li>
+      </ol>
+
+      <div class="era-grid">
+        <article class="era">
+          <header class="era__head">
+            <span class="era__badge" aria-hidden="true">01</span>
+            <div><p class="era__kicker">Gênesis</p><h3>Pacto da Criação e Redenção</h3></div>
+          </header>
+          <div class="era__body">
+            <p class="era__ref"><span>Texto-base</span>Gênesis 1–3 <em>(especialmente Gn 2.15-17 e Gn 3.15)</em>.</p>
+            <div class="era__point">
+              <p class="era__label"><span class="dot" aria-hidden="true"></span>Identidade e Poder <small>Preâmbulo / Prólogo</small></p>
+              <p>O Senhor Deus (<em>Yahweh Elohim</em>), o Criador soberano que formou o homem do pó, soprou-lhe a vida e plantou um jardim abundante para ele (Gn 2.4-9).</p>
+            </div>
+            <div class="era__point">
+              <p class="era__label"><span class="dot" aria-hidden="true"></span>Exigência <small>Estipulação</small></p>
+              <p>Cultivar e guardar o jardim, e não comer da árvore do conhecimento do bem e do mal (Gn 2.15-17).</p>
+            </div>
+            <div class="era__point">
+              <p class="era__label"><span class="dot" aria-hidden="true"></span>Ameaça e Promessa <small>Sanções</small></p>
+              <p>A ameaça de morte certa pela desobediência (“no dia em que dela comeres, certamente morrerás” — Gn 2.17) e, após a queda, a promessa graciosa de um descendente que esmagaria a cabeça da serpente (Gn 3.15).</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="era">
+          <header class="era__head">
+            <span class="era__badge" aria-hidden="true">02</span>
+            <div><p class="era__kicker">Êxodo</p><h3>Pacto Mosaico (Sinaítico)</h3></div>
+          </header>
+          <div class="era__body">
+            <p class="era__ref"><span>Texto-base</span>Êxodo 20.1-17 <em>(complementado por Deuteronômio 28 para as sanções detalhadas)</em>.</p>
+            <div class="era__point">
+              <p class="era__label"><span class="dot" aria-hidden="true"></span>Identidade <small>Preâmbulo</small></p>
+              <p>“Eu sou o Senhor, teu Deus...” (Êx 20.2a).</p>
+            </div>
+            <div class="era__point">
+              <p class="era__label"><span class="dot" aria-hidden="true"></span>Poder e Graça <small>Prólogo Histórico</small></p>
+              <p>“...que te tirei da terra do Egito, da casa da servidão” (Êx 20.2b). <strong>A lei vem depois da redenção.</strong></p>
+            </div>
+            <div class="era__point">
+              <p class="era__label"><span class="dot" aria-hidden="true"></span>Exigência <small>Estipulações</small></p>
+              <p>Os Dez Mandamentos (Êx 20.3-17) e o código da aliança subsequente.</p>
+            </div>
+            <div class="era__point">
+              <p class="era__label"><span class="dot" aria-hidden="true"></span>Promessa e Ameaça <small>Sanções</small></p>
+              <p>Ameaça de punição à iniquidade dos pais nos filhos até a terceira e quarta geração dos que o aborrecem, e promessa de misericórdia até mil gerações dos que o amam e guardam seus mandamentos (Êx 20.5-6), além da promessa de vida longa na terra (Êx 20.12).</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="era">
+          <header class="era__head">
+            <span class="era__badge" aria-hidden="true">03</span>
+            <div><p class="era__kicker">1 e 2 Samuel</p><h3>Pacto Davídico</h3></div>
+          </header>
+          <div class="era__body">
+            <p class="era__ref"><span>Texto-base</span>1 Samuel 12.6-25 <em>(e 2 Samuel 7.8-16 para o pacto real específico)</em>.</p>
+            <div class="era__point">
+              <p class="era__label"><span class="dot" aria-hidden="true"></span>Identidade e Poder <small>Preâmbulo / Prólogo</small></p>
+              <p>Samuel convoca o povo perante o Senhor e relembra os atos poderosos de Deus desde a saída do Egito até os livramentos nos dias dos juízes (1 Sm 12.6-11). Em 2 Sm 7.8, Deus diz: “Eu te tomei da malhada... para que fosses príncipe sobre o meu povo”.</p>
+            </div>
+            <div class="era__point">
+              <p class="era__label"><span class="dot" aria-hidden="true"></span>Exigência <small>Estipulações</small></p>
+              <p>Temer ao Senhor, servi-lo em verdade e de todo o coração, não se desviando após ídolos (1 Sm 12.14, 20, 24).</p>
+            </div>
+            <div class="era__point">
+              <p class="era__label"><span class="dot" aria-hidden="true"></span>Promessa e Ameaça <small>Sanções</small></p>
+              <p>Se temerem e ouvirem a voz do Senhor, tudo irá bem (1 Sm 12.14); se forem rebeldes, a mão do Senhor será contra eles e contra o seu rei, consumindo-os (1 Sm 12.15, 25). No pacto davídico (2 Sm 7.14-16), há a ameaça de disciplina com vara de homens se o rei pecar, mas a promessa inquebrável de que a misericórdia de Deus jamais se apartará da casa de Davi.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="era">
+          <header class="era__head">
+            <span class="era__badge" aria-hidden="true">04</span>
+            <div><p class="era__kicker">Os Profetas</p><h3>O Novo Pacto</h3></div>
+          </header>
+          <div class="era__body">
+            <p class="era__ref"><span>Texto-base</span>Jeremias 31.31-34 <em>(ou Oséias 2.14-23)</em>.</p>
+            <div class="era__point">
+              <p class="era__label"><span class="dot" aria-hidden="true"></span>Identidade e Poder <small>Preâmbulo / Prólogo</small></p>
+              <p>“Eis que vêm dias, diz o Senhor... segundo a aliança que fiz com seus pais, no dia em que os tomei pela mão, para os tirar da terra do Egito” (Jr 31.31-32).</p>
+            </div>
+            <div class="era__point">
+              <p class="era__label"><span class="dot" aria-hidden="true"></span>Ameaça / Juízo Histórico <small>Contexto</small></p>
+              <p>A menção de que Israel invalidou a aliança anterior, resultando no juízo do exílio (implícito no v. 32).</p>
+            </div>
+            <div class="era__point">
+              <p class="era__label"><span class="dot" aria-hidden="true"></span>Exigência Interna <small>Estipulação Renovada</small></p>
+              <p>A lei continua existindo, mas agora <strong>internalizada</strong>: “Na mente, lhes imprimirei as minhas leis, também no coração lhas inscreverei” (Jr 31.33a).</p>
+            </div>
+            <div class="era__point">
+              <p class="era__label"><span class="dot" aria-hidden="true"></span>Promessa <small>Sanção Graciosa</small></p>
+              <p>A fórmula central de todo o pacto (“Eu serei o seu Deus, e eles serão o meu povo” — Jr 31.33b) acompanhada da promessa definitiva de perdão: “perdoarei as suas iniquidades e dos seus pecados jamais me lembrarei” (Jr 31.34).</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== 06 · A CEIA DO SENHOR ====================== -->
+  <section class="sec sec--cream" id="ceia" aria-labelledby="ceia-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow"><span>06</span> A Ceia do Senhor</p>
+        <h2 class="sec-title" id="ceia-title">O pacto na <em>Ceia do Senhor</em></h2>
+        <p class="sec-lead">Na noite em que foi entregue, Jesus toma a Ceia da Páscoa e a ressignifica. Ali, a estrutura da nova aliança ganha corpo, sangue, pão e cálice.</p>
+      </header>
+
+      <div class="ceia-banner">
+        <div class="ceia-banner__art" aria-hidden="true">
+          <img src="assets/ic-ceia-mesa.png" width="291" height="250" alt="" loading="lazy" decoding="async">
+        </div>
+        <div>
+          <p class="ceia-banner__kicker">Lucas 22.14-20 · 1 Coríntios 11.23-26</p>
+          <h3>A nova aliança no meu sangue</h3>
+          <p>“Este cálice é a nova aliança no meu sangue.” — Lc 22.20</p>
+        </div>
+      </div>
+
+      <div class="ceia-list">
+        <article class="ceia-card">
+          <div class="ceia-card__head">
+            <span class="ceia-card__icon"><img src="assets/ic-ceia-preambulo.png" width="114" height="109" alt="" loading="lazy" decoding="async"></span>
+            <div>
+              <span class="ceia-card__num">Elemento 01</span>
+              <h3>Preâmbulo</h3>
+              <p class="ceia-card__sub">Identidade do Suserano</p>
+            </div>
+          </div>
+          <div class="ceia-card__body">
+            <p>“Ardentemente tenho desejado comer convosco esta Páscoa” — Lc 22.15, identificando-se como o <strong>Senhor da mesa e o cumprimento do Reino de Deus</strong> (Lc 22.16, 18).</p>
+          </div>
+        </article>
+
+        <article class="ceia-card">
+          <div class="ceia-card__head">
+            <span class="ceia-card__icon"><img src="assets/ic-ceia-prologo.png" width="106" height="112" alt="" loading="lazy" decoding="async"></span>
+            <div>
+              <span class="ceia-card__num">Elemento 02</span>
+              <h3>Prólogo Histórico</h3>
+              <p class="ceia-card__sub">O Poder e a Graça Passada</p>
+            </div>
+          </div>
+          <div class="ceia-card__body">
+            <p><strong>A Ceia ocorre dentro da celebração da Páscoa</strong> — o memorial do Êxodo, quando Deus libertou Israel do Egito com mão poderosa. Jesus ressignifica essa história apontando para a libertação definitiva que Ele mesmo realizaria na cruz no dia seguinte: <strong>o seu corpo entregue e o seu sangue derramado por muitos</strong> (Lc 22.19-20; Mt 26.28).</p>
+          </div>
+        </article>
+
+        <article class="ceia-card">
+          <div class="ceia-card__head">
+            <span class="ceia-card__icon"><img src="assets/ic-ceia-estipulacoes.png" width="129" height="105" alt="" loading="lazy" decoding="async"></span>
+            <div>
+              <span class="ceia-card__num">Elemento 03</span>
+              <h3>Estipulações</h3>
+              <p class="ceia-card__sub">Exigências e Leis</p>
+            </div>
+          </div>
+          <div class="ceia-card__body">
+            <p><strong>“Fazei isto em memória de mim”</strong> — Lc 22.19; 1 Co 11.24-25, somada ao novo mandamento do amor mútuo dado naquela mesma noite (Jo 13.34-35) e ao exame sincero de si mesmo ao participar da mesa (1 Co 11.28).</p>
+          </div>
+        </article>
+
+        <article class="ceia-card">
+          <div class="ceia-card__head">
+            <span class="ceia-card__icon"><img src="assets/ic-ceia-sancoes.png" width="116" height="107" alt="" loading="lazy" decoding="async"></span>
+            <div>
+              <span class="ceia-card__num">Elemento 04</span>
+              <h3>Sanções</h3>
+              <p class="ceia-card__sub">Bênçãos e Maldições</p>
+            </div>
+          </div>
+          <div class="ceia-card__body">
+            <p>A bênção prometida é a <strong>remissão dos pecados e a comunhão plena no Reino vindouro</strong> (Mt 26.28-29). A maldição pela quebra da aliança antiga — a morte que cabia ao povo transgressor — <strong>recai integralmente sobre o próprio Cristo</strong> (“meu corpo, que é dado por vós”, “sangue derramado por vós” — Lc 22.19-20). Paulo ainda adverte que quem participa indignamente sem discernir o corpo atrai juízo disciplinar para si mesmo (1 Co 11.27-30).</p>
+          </div>
+        </article>
+
+        <article class="ceia-card">
+          <div class="ceia-card__head">
+            <span class="ceia-card__icon"><img src="assets/ic-ceia-testemunhas.png" width="111" height="108" alt="" loading="lazy" decoding="async"></span>
+            <div>
+              <span class="ceia-card__num">Elemento 05</span>
+              <h3>Testemunhas e Sinais</h3>
+              <p class="ceia-card__sub">Memorial e Continuidade</p>
+            </div>
+          </div>
+          <div class="ceia-card__body">
+            <p>O pão partido e o cálice do vinho tornam-se os <strong>sinais visíveis e selos sacramentais da Nova Aliança</strong> (“Este cálice é a nova aliança no meu sangue” — Lc 22.20), proclamando a morte do Senhor de geração em geração <strong>até que Ele venha</strong> (1 Co 11.26).</p>
+          </div>
+        </article>
+      </div>
+
+      <figure class="poster">
+        <button class="poster__btn" type="button" data-poster="assets/poster-ceia.webp" data-caption="Infográfico original — Os elementos do pacto na Ceia do Senhor: a estrutura da Nova Aliança em Lucas 22 e 1 Coríntios 11." aria-label="Ampliar o infográfico Os elementos do pacto na Ceia do Senhor">
+          <img src="assets/poster-ceia.webp" width="1344" height="756" alt="Infográfico original da apresentação: os cinco elementos do pacto na Ceia do Senhor ao redor de uma mesa com pão e cálice." loading="lazy" decoding="async">
+          <span class="poster__zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5"/></svg>Ampliar infográfico</span>
+        </button>
+        <figcaption>Infográfico original da apresentação · toque para ampliar</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ====================== 07 · PANORAMA ====================== -->
+  <section class="sec sec--dark sec--panorama" id="panorama" aria-labelledby="panorama-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow"><span>07</span> Panorama</p>
+        <h2 class="sec-title" id="panorama-title">Desenvolvimento progressivo <em>da aliança</em></h2>
+        <p class="sec-lead">A Revelação Messiânica Segundo Gerard Van Groningen — da Criação à Consumação. Seis etapas mostram como a aliança caminha até seu cumprimento definitivo em Cristo.</p>
+      </header>
+
+      <div class="steps">
+        <article class="step">
+          <div class="step__track">
+            <span class="step__icon"><img src="assets/ic-criacao.png" width="92" height="110" alt="" loading="lazy" decoding="async"></span>
+            <span class="step__num" aria-hidden="true">01</span>
+          </div>
+          <div class="step__content">
+            <h3>Criação e Queda</h3>
+            <p class="step__who">Adão</p>
+            <p class="step__ref">Gn 1–3</p>
+            <p class="step__desc">A Semente da Mulher. Promessa inicial de redenção no Éden.</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="step__track">
+            <span class="step__icon"><img src="assets/ic-preservacao.png" width="121" height="124" alt="" loading="lazy" decoding="async"></span>
+            <span class="step__num" aria-hidden="true">02</span>
+          </div>
+          <div class="step__content">
+            <h3>Preservação</h3>
+            <p class="step__who">Noé</p>
+            <p class="step__ref">Gn 6–9</p>
+            <p class="step__desc">Pacto Cósmico. Preservação da criação e sinal do arco-íris.</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="step__track">
+            <span class="step__icon"><img src="assets/ic-promessa.png" width="126" height="104" alt="" loading="lazy" decoding="async"></span>
+            <span class="step__num" aria-hidden="true">03</span>
+          </div>
+          <div class="step__content">
+            <h3>Promessa</h3>
+            <p class="step__who">Abraão</p>
+            <p class="step__ref">Gn 12, 15, 17</p>
+            <p class="step__desc">Povo e Bênção. Aliança de graça e descendência às nações.</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="step__track">
+            <span class="step__icon"><img src="assets/ic-lei.png" width="89" height="110" alt="" loading="lazy" decoding="async"></span>
+            <span class="step__num" aria-hidden="true">04</span>
+          </div>
+          <div class="step__content">
+            <h3>Lei e Adoração</h3>
+            <p class="step__who">Moisés</p>
+            <p class="step__ref">Êx 19–24</p>
+            <p class="step__desc">Nação Santa e Tabernáculo. A lei e a habitação de Deus com Seu povo.</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="step__track">
+            <span class="step__icon"><img src="assets/ic-reino.png" width="117" height="103" alt="" loading="lazy" decoding="async"></span>
+            <span class="step__num" aria-hidden="true">05</span>
+          </div>
+          <div class="step__content">
+            <h3>Reino e Trono</h3>
+            <p class="step__who">Davi</p>
+            <p class="step__ref">2 Sm 7</p>
+            <p class="step__desc">O Rei Messiânico Eterno. Promessa de trono e linhagem perpétua.</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="step__track">
+            <span class="step__icon"><img src="assets/ic-consumacao.png" width="112" height="108" alt="" loading="lazy" decoding="async"></span>
+            <span class="step__num" aria-hidden="true">06</span>
+          </div>
+          <div class="step__content">
+            <h3>Consumação</h3>
+            <p class="step__who">Nova Aliança</p>
+            <p class="step__ref">Jr 31 · Lc 22</p>
+            <p class="step__desc">Plenitude em Cristo. Cumprimento definitivo e redenção eterna.</p>
+          </div>
+        </article>
+      </div>
+
+      <figure class="poster">
+        <button class="poster__btn" type="button" data-poster="assets/poster-panorama.webp" data-caption="Infográfico original — Desenvolvimento progressivo da aliança: a Revelação Messiânica Segundo Gerard Van Groningen, da Criação à Consumação." aria-label="Ampliar o infográfico Desenvolvimento progressivo da aliança">
+          <img src="assets/poster-panorama.webp" width="1344" height="756" alt="Infográfico original da apresentação: linha do tempo em seis etapas — Criação e Queda, Preservação, Promessa, Lei e Adoração, Reino e Trono, Consumação — com ícones e referências bíblicas." loading="lazy" decoding="async">
+          <span class="poster__zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5"/></svg>Ampliar infográfico</span>
+        </button>
+        <figcaption>Infográfico original da apresentação · toque para ampliar</figcaption>
+      </figure>
+      <p class="panorama__footnote">As seis etapas acompanham o infográfico original da aula.</p>
+    </div>
+  </section>
+
+  <!-- ====================== 08 · CONCLUSÃO ====================== -->
+  <section class="sec sec--cream sec--conclusao" id="conclusao" aria-labelledby="conclusao-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow"><span>08</span> Conclusão</p>
+        <h2 class="sec-title" id="conclusao-title">A aliança como <em>arquitetura da fé</em></h2>
+        <p class="sec-lead">A aliança não é apenas um tema entre outros: é a estrutura que dá unidade à Escritura e sustenta a fé e a prática bíblica.</p>
+      </header>
+
+      <figure class="quote quote--feature quote--closing">
+        <div class="quote__head">
+          <img class="quote__avatar" src="assets/horton.webp" width="420" height="420" alt="Retrato do teólogo Michael Horton." loading="lazy" decoding="async">
+          <div>
+            <p class="quote__name">Michael Horton</p>
+            <p class="quote__work"><cite>O Deus da Promessa</cite> <span>· p. 10</span></p>
+          </div>
+          <span class="quote__mark" aria-hidden="true">“</span>
+        </div>
+        <blockquote><p>O que une todos esses temas? O que os une não é em si um dogma central, mas <strong>uma estrutura arquitetônica</strong>, uma matriz de vigas mestras e pilares que sustentam a estrutura da fé e da prática bíblica. Essa estrutura arquitetônica particular, a qual cremos que a própria Escritura se submete, <strong>é a aliança</strong>. Não é simplesmente o conceito de aliança, mas a existência concreta dos relacionamentos pactuais de Deus na História que fornece o contexto no qual reconhecemos a unidade da Escritura em meio à sua surpreendente variedade.</p></blockquote>
+      </figure>
+
+      <div class="takeaways">
+        <h3>Para guardar</h3>
+        <ol>
+          <li><strong>A aliança é o centro.</strong> Sem a noção bíblica de pacto, toda a arquitetura presbiteriana cai.</li>
+          <li><strong>O pacto tem uma estrutura.</strong> Preâmbulo, prólogo histórico, estipulações, sanções, testemunhas e sinais organizam a relação de Deus com seu povo.</li>
+          <li><strong>Tudo aponta para Cristo.</strong> De Gênesis à Ceia do Senhor, a aliança se desenvolve até a consumação na Nova Aliança.</li>
+        </ol>
+      </div>
+
+      <div class="thanks">
+        <img class="thanks__banner" src="assets/capa-banner.webp" width="900" height="250" alt="" loading="lazy" decoding="async">
+        <div class="thanks__body">
+          <span class="thanks__kicker">Presbiterianismo Puro e Simples</span>
+          <h3>Muito obrigado!</h3>
+          <p>Aula 01 · O Deus que faz aliança</p>
+          <a class="thanks__link" href="#inicio">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+            Voltar ao início
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div><!-- /.main__inner -->
+
+<footer class="footer" aria-labelledby="refs-title">
+  <div class="wrap">
+    <p class="footer__eyebrow">Para continuar estudando</p>
+    <h2 id="refs-title">Referências</h2>
+    <ul class="refs">
+      <li><strong>Byung-Chul Han</strong><span><em>Sociedade da Transparência</em> · p. 19.</span></li>
+      <li><strong>Michael Horton</strong><span><em>O Deus da Promessa</em> · pp. 7-10.</span></li>
+      <li><strong>O. Palmer Robertson</strong><span><em>Alianças</em> · pp. 9 e 13.</span></li>
+      <li><strong>Gerard Van Groningen</strong><span>Referência do infográfico “Desenvolvimento progressivo da aliança: a Revelação Messiânica — da Criação à Consumação”.</span></li>
+      <li><strong>Sagrada Escritura</strong><span>Referências bíblicas indicadas ao longo de cada seção.</span></li>
+    </ul>
+    <p class="footer__note">Página adaptada da apresentação <em>Presbiterianismo Puro e Simples — Aula 01: O Deus que faz aliança</em>. O conteúdo e as imagens foram reaproveitados do material original; o arquivo em PowerPoint foi preservado sem alterações.</p>
+    <div class="footer__bottom">
+      <span>Presbiterianismo Puro e Simples · Aula 01</span>
+      <a href="#inicio">Voltar ao topo
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+</main>
+
+<button class="to-top" id="toTop" type="button" aria-label="Voltar ao topo">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<dialog class="lightbox" id="lightbox" aria-labelledby="lightboxCaption">
+  <button class="lightbox__btn lightbox__zoom" id="lightboxZoom" type="button" aria-pressed="false">Ampliar</button>
+  <button class="lightbox__btn lightbox__close" id="lightboxClose" type="button" aria-label="Fechar infográfico">&times;</button>
+  <div class="lightbox__scroll" id="lightboxScroll">
+    <img class="lightbox__img" id="lightboxImg" src="assets/poster-elementos.webp" width="1344" height="756" alt="" decoding="async">
+  </div>
+  <p class="lightbox__caption" id="lightboxCaption"></p>
+</dialog>
+
+<script>
+(function () {
+  'use strict';
+
+  var doc = document.documentElement;
+  var body = document.body;
+  var reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  function $(sel, ctx) { return (ctx || document).querySelector(sel); }
+  function $$(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
+
+  /* ---------- Progresso de leitura, topo e botão voltar ao topo ---------- */
+  var progressBar = $('#progressBar');
+  var railBar = $('#railBar');
+  var railPct = $('#railPct');
+  var topbar = $('#topbar');
+  var toTop = $('#toTop');
+  var ticking = false;
+
+  function updateScrollUI() {
+    var scrollTop = window.pageYOffset || doc.scrollTop || 0;
+    var max = Math.max(doc.scrollHeight - window.innerHeight, 1);
+    var pct = Math.min(1, Math.max(0, scrollTop / max));
+    if (progressBar) progressBar.style.width = (pct * 100).toFixed(2) + '%';
+    if (railBar) railBar.style.width = (pct * 100).toFixed(2) + '%';
+    if (railPct) railPct.textContent = Math.round(pct * 100) + '%';
+    if (topbar) topbar.classList.toggle('is-scrolled', scrollTop > 24);
+    var nearBottom = (scrollTop + window.innerHeight) >= (doc.scrollHeight - 110);
+    if (toTop) toTop.classList.toggle('is-visible', scrollTop > 700 && !nearBottom);
+    ticking = false;
+  }
+  function requestScrollUI() {
+    if (!ticking) {
+      ticking = true;
+      if (window.requestAnimationFrame) window.requestAnimationFrame(updateScrollUI);
+      else window.setTimeout(updateScrollUI, 60);
+    }
+  }
+  window.addEventListener('scroll', requestScrollUI, { passive: true });
+  window.addEventListener('resize', requestScrollUI);
+  updateScrollUI();
+
+  if (toTop) {
+    toTop.addEventListener('click', function () {
+      try { window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }); }
+      catch (err) { window.scrollTo(0, 0); }
+    });
+  }
+
+  /* ---------- Seção ativa no índice ---------- */
+  var navLinks = $$('.nav-link[data-nav]');
+  var sections = $$('main section[id]');
+  function setActiveNav(id) {
+    navLinks.forEach(function (link) {
+      if (id && link.getAttribute('data-nav') === id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  if ('IntersectionObserver' in window && sections.length) {
+    var visible = {};
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) visible[entry.target.id] = true;
+        else delete visible[entry.target.id];
+      });
+      for (var i = 0; i < sections.length; i++) {
+        if (visible[sections[i].id]) { setActiveNav(sections[i].id); return; }
+      }
+    }, { rootMargin: '-38% 0px -55% 0px', threshold: 0 });
+    sections.forEach(function (sec) { spy.observe(sec); });
+    window.addEventListener('scroll', function () {
+      var y = window.pageYOffset || doc.scrollTop || 0;
+      if (y < 180) setActiveNav('');
+      else if (y + window.innerHeight >= doc.scrollHeight - 70) setActiveNav(sections[sections.length - 1].id);
+    }, { passive: true });
+  }
+
+  /* ---------- Índice em gaveta ---------- */
+  var drawer = $('#drawer');
+  var menuBtn = $('#menuBtn');
+  var heroIndexBtn = $('#heroIndexBtn');
+  var drawerClose = $('#drawerClose');
+  var drawerOpen = false;
+  var lastFocus = null;
+
+  function openDrawer(trigger) {
+    if (!drawer || drawerOpen) return;
+    drawerOpen = true;
+    lastFocus = trigger || document.activeElement;
+    drawer.classList.add('is-open');
+    drawer.setAttribute('aria-hidden', 'false');
+    if (menuBtn) menuBtn.setAttribute('aria-expanded', 'true');
+    if (heroIndexBtn) heroIndexBtn.setAttribute('aria-expanded', 'true');
+    doc.classList.add('drawer-open');
+    body.classList.add('drawer-open');
+    window.setTimeout(function () { if (drawerClose) drawerClose.focus(); }, 90);
+  }
+  function closeDrawer(restoreFocus) {
+    if (!drawer || !drawerOpen) return;
+    drawerOpen = false;
+    drawer.classList.remove('is-open');
+    if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false');
+    if (heroIndexBtn) heroIndexBtn.setAttribute('aria-expanded', 'false');
+    doc.classList.remove('drawer-open');
+    body.classList.remove('drawer-open');
+    if (restoreFocus !== false && lastFocus && typeof lastFocus.focus === 'function') {
+      try { lastFocus.focus({ preventScroll: true }); } catch (err) { lastFocus.focus(); }
+    }
+    drawer.setAttribute('aria-hidden', 'true');
+  }
+  if (menuBtn) menuBtn.addEventListener('click', function () { openDrawer(menuBtn); });
+  if (heroIndexBtn) heroIndexBtn.addEventListener('click', function () { openDrawer(heroIndexBtn); });
+  if (drawerClose) drawerClose.addEventListener('click', function () { closeDrawer(); });
+  if (drawer) {
+    drawer.addEventListener('click', function (e) {
+      if (e.target && e.target.hasAttribute && e.target.hasAttribute('data-close-drawer')) closeDrawer();
+    });
+    $$('a[href]', drawer).forEach(function (link) {
+      link.addEventListener('click', function () {
+        var href = link.getAttribute('href') || '';
+        var target = (href.charAt(0) === '#' && href.length > 1) ? document.getElementById(href.slice(1)) : null;
+        if (!target) { closeDrawer(); return; }
+        target.setAttribute('tabindex', '-1');
+        try { target.focus({ preventScroll: true }); } catch (err) { target.focus(); }
+        closeDrawer(false);
+        target.addEventListener('blur', function onBlur() {
+          target.removeAttribute('tabindex');
+          target.removeEventListener('blur', onBlur);
+        });
+      });
+    });
+    drawer.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' || e.key === 'Esc') { e.preventDefault(); closeDrawer(); return; }
+      if (e.key !== 'Tab') return;
+      var items = $$('a[href], button:not([disabled])', drawer);
+      if (!items.length) return;
+      var first = items[0];
+      var last = items[items.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+  }
+
+  /* ---------- Lightbox dos infográficos ---------- */
+  var lightbox = $('#lightbox');
+  var lbImg = $('#lightboxImg');
+  var lbCap = $('#lightboxCaption');
+  var lbClose = $('#lightboxClose');
+  var lbZoom = $('#lightboxZoom');
+  var lbScroll = $('#lightboxScroll');
+  var lbTrigger = null;
+
+  function setZoom(on) {
+    if (!lightbox || !lbZoom) return;
+    lightbox.classList.toggle('is-zoomed', !!on);
+    lbZoom.setAttribute('aria-pressed', on ? 'true' : 'false');
+    lbZoom.textContent = on ? 'Reduzir' : 'Ampliar';
+    if (lbScroll) { lbScroll.scrollTop = 0; lbScroll.scrollLeft = 0; }
+  }
+  function restoreLightboxTrigger() {
+    if (lbTrigger && typeof lbTrigger.focus === 'function') {
+      try { lbTrigger.focus({ preventScroll: true }); } catch (err) { lbTrigger.focus(); }
+    }
+  }
+  function closeLightbox() {
+    if (!lightbox) return;
+    if (typeof lightbox.close === 'function' && lightbox.open) {
+      lightbox.close();
+    } else {
+      lightbox.removeAttribute('open');
+      doc.classList.remove('lightbox-open');
+      setZoom(false);
+      restoreLightboxTrigger();
+    }
+  }
+  function openLightbox(trigger) {
+    if (!lightbox) return;
+    lbTrigger = trigger;
+    var poster = trigger.getAttribute('data-poster') || '';
+    var caption = trigger.getAttribute('data-caption') || '';
+    var innerImg = trigger.querySelector('img');
+    if (lbImg) {
+      lbImg.src = poster;
+      lbImg.alt = (innerImg && innerImg.alt) ? innerImg.alt : caption;
+    }
+    if (lbCap) lbCap.textContent = caption;
+    setZoom(false);
+    if (typeof lightbox.showModal === 'function') lightbox.showModal();
+    else lightbox.setAttribute('open', '');
+    doc.classList.add('lightbox-open');
+    if (lbClose) lbClose.focus();
+  }
+  if (lightbox) {
+    $$('[data-poster]').forEach(function (btn) {
+      btn.addEventListener('click', function () { openLightbox(btn); });
+    });
+    if (lbClose) lbClose.addEventListener('click', closeLightbox);
+    if (lbZoom) lbZoom.addEventListener('click', function () {
+      setZoom(!lightbox.classList.contains('is-zoomed'));
+    });
+    lightbox.addEventListener('click', function (e) {
+      if (e.target === lightbox) closeLightbox();
+    });
+    lightbox.addEventListener('close', function () {
+      doc.classList.remove('lightbox-open');
+      setZoom(false);
+      restoreLightboxTrigger();
+    });
+    lightbox.addEventListener('cancel', function () {
+      doc.classList.remove('lightbox-open');
+    });
+  }
+})();
+</script>
+</body>
+</html>
+</body>
+</html>
